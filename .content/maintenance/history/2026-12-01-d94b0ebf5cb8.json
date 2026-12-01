@@ -1,0 +1,64 @@
+{
+  "pages": [
+    {
+      "url": "/comparatifs/aspirateur-eau-poussiere/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-comparison-eau-poussiere-2026-12-01.md"
+    },
+    {
+      "url": "/guides/decolmatage-automatique/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-guide-decolmatage-2026-12-01.md"
+    },
+    {
+      "url": "/marques/makita/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-brand-makita-2026-12-01.md"
+    },
+    {
+      "url": "/modeles/bosch-gas-35-m-afc/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-model-bosch-gas-35-m-afc-2026-12-01.md"
+    },
+    {
+      "url": "/usages/aspirateur-platre/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-usage-platre-2026-12-01.md"
+    },
+    {
+      "url": "/comparatifs/aspirateur-industriel/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-comparison-industriel-2026-12-01.md"
+    },
+    {
+      "url": "/guides/depression-kpa-mbar-air-watt/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-guide-depression-2026-12-01.md"
+    },
+    {
+      "url": "/marques/mirka/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-brand-mirka-2026-12-01.md"
+    },
+    {
+      "url": "/modeles/festool-ctl-midi/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-model-festool-ctl-midi-2026-12-01.md"
+    },
+    {
+      "url": "/usages/aspirateur-ponceuse/",
+      "reviewed_at": "2026-12-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-usage-ponceuse-2026-12-01.md"
+    }
+  ]
+}
