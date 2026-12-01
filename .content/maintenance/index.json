@@ -1,1 +1,95 @@
-{"schema_version": 1, "pages": {}}
+{
+  "schema_version": 1,
+  "pages": {
+    "/comparatifs/aspirateur-eau-poussiere/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2026-12-31",
+      "fingerprint": "42e35fdc29f63e2fc03686a36c3cab93aacedf356402501fc2dce08cc07b9b57",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-comparison-eau-poussiere-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/comparison-content-workflow/SKILL.md"
+    },
+    "/guides/decolmatage-automatique/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-03-01",
+      "fingerprint": "38b6e66fa6a8f5b896172db950f08ab4f161300d9d17badc138a88dfe29b212c",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-guide-decolmatage-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/marques/makita/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-01-15",
+      "fingerprint": "2eb495ff8e38b837fcae66ec0da1ffcfec610dcc164cbdf6a4cf6118a2ed5038",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-brand-makita-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/brand-content-workflow/SKILL.md"
+    },
+    "/modeles/bosch-gas-35-m-afc/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-01-15",
+      "fingerprint": "bf4c135d2404a4ac77b31bc62064a010aa267b1d1f89fb31f05c646355e3bd9d",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-model-bosch-gas-35-m-afc-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/model-content-workflow/SKILL.md"
+    },
+    "/usages/aspirateur-platre/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-03-01",
+      "fingerprint": "bb305b64a34c225f6138fb59cbf703fb2b33d1a028678d91d8171069f5ebd86e",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-usage-platre-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/usage-content-workflow/SKILL.md"
+    },
+    "/comparatifs/aspirateur-industriel/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2026-12-31",
+      "fingerprint": "9f10e6b2ccec167aa08b59a09ed91ec36e909276f47d4bc47b1f6d45b69eb859",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-comparison-industriel-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/comparison-content-workflow/SKILL.md"
+    },
+    "/guides/depression-kpa-mbar-air-watt/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-03-01",
+      "fingerprint": "4d78f7ecccc059e720e2bd9c592f4aa0684b57406d14d8f9a6018f71e2f4212f",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-guide-depression-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/marques/mirka/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-01-15",
+      "fingerprint": "c3dbaf5fd16bbcca74fce38261addeb71c8687e5d5587d572bf3e412f4031aa4",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-brand-mirka-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/brand-content-workflow/SKILL.md"
+    },
+    "/modeles/festool-ctl-midi/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-01-15",
+      "fingerprint": "662d469c63587ecf04a7969a1d6d1e3835d5187dd36b97bf8526e4abdf8b8630",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-model-festool-ctl-midi-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/model-content-workflow/SKILL.md"
+    },
+    "/usages/aspirateur-ponceuse/": {
+      "last_reviewed": "2026-12-01",
+      "next_review": "2027-03-01",
+      "fingerprint": "4b2ca4cd6a9af7da7624ba32cc49f28a70ab5fbaeb3a48834ff94bc89da88041",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-usage-ponceuse-2026-12-01.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/usage-content-workflow/SKILL.md"
+    }
+  }
+}
