@@ -1,1 +1,95 @@
-{"schema_version": 1, "pages": {}}
+{
+  "schema_version": 1,
+  "pages": {
+    "/comparatifs/aspirateur-professionnel/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-01-31",
+      "fingerprint": "89fb225ef9d90d437fe46cf601f40cc45798b2db485d2b2072d4b29e75ff6b5d",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/comparison-content-workflow/SKILL.md"
+    },
+    "/guides/entretien-aspirateur-chantier/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "28c66a3a5c20f36bdba4a43334bbc863bb210d178e2234eaf15873a440b649b8",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/marques/nilfisk/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-02-15",
+      "fingerprint": "ce4bc23bb6839d65f860b6d847911706e33efd28fb6da15b5c6a9b2ee1d3d03a",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/brand-content-workflow/SKILL.md"
+    },
+    "/modeles/karcher-nt-30-1-tact/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-02-15",
+      "fingerprint": "7c4437d6b1b1be204812730f26e3095378b2f5fd091fbd58fe2f7fc9ba1c151b",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/model-content-workflow/SKILL.md"
+    },
+    "/usages/aspirateur-scie/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "39fbcfda5fc7098e575067a777220e2c685d3b80a5c1e69dc48f999ef3607331",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/usage-content-workflow/SKILL.md"
+    },
+    "/comparatifs/meilleur-aspirateur-de-chantier/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-01-31",
+      "fingerprint": "3872abd5f9e2b601465690fbee045c28da671fc04b106cc23719355cda59c3da",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/comparison-content-workflow/SKILL.md"
+    },
+    "/guides/filtre-hepa-aspirateur/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "20c008b75cea032361bfee0256896587b1450da6229c4ce6e22fa8b0e353ddd9",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/guide-content-workflow/SKILL.md"
+    },
+    "/marques/parkside/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-02-15",
+      "fingerprint": "38d88b859bbead2122e02fccdc913e17363b99887545496128b25c0c5410aefa",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/brand-content-workflow/SKILL.md"
+    },
+    "/modeles/karcher-wd2/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-02-15",
+      "fingerprint": "7a7b1870aeb198683e7f9ebd603c32216103651b36e79ee68c3ebd07be9c94a2",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/model-content-workflow/SKILL.md"
+    },
+    "/usages/aspirateur-ponceuse/": {
+      "last_reviewed": "2027-01-01",
+      "next_review": "2027-04-01",
+      "fingerprint": "4b2ca4cd6a9af7da7624ba32cc49f28a70ab5fbaeb3a48834ff94bc89da88041",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md",
+      "next_action": "NONE",
+      "content_workflow": ".agents/skills/usage-content-workflow/SKILL.md"
+    }
+  }
+}
