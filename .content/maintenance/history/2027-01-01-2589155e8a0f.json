@@ -1,0 +1,64 @@
+{
+  "pages": [
+    {
+      "url": "/comparatifs/aspirateur-professionnel/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/guides/entretien-aspirateur-chantier/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/marques/nilfisk/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/modeles/karcher-nt-30-1-tact/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/usages/aspirateur-scie/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/comparatifs/meilleur-aspirateur-de-chantier/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/guides/filtre-hepa-aspirateur/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/marques/parkside/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/modeles/karcher-wd2/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    },
+    {
+      "url": "/usages/aspirateur-ponceuse/",
+      "reviewed_at": "2027-01-01",
+      "decision": "KEEP",
+      "audit_report": ".content/reviews/maintenance-2027-01-01-lot.md"
+    }
+  ]
+}
